@@ -1,0 +1,9 @@
+name = "didino-store"
+compatibility_date = "2026-12-14"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "didino-db"
+database_id = "622ac24c-3150-413d-b28a-23860534f721"
+migrations_dir = "migrations"
